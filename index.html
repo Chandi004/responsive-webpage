@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Internship Portal</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<nav>
+  <div class="nav-item">
+    <a href="javascript:void(0)" onclick="toggleMenu('jobsMenu', event)">Jobs</a>
+    <div class="dropdown" id="jobsMenu">
+      <a href="#">Software Developer</a>
+      <a href="#">Frontend Developer</a>
+      <a href="#">Backend Developer</a>
+      <a href="#">Data Analyst</a>
+      <a href="#">UI/UX Designer</a>
+    </div>
+  </div>
+
+  <div class="nav-item">
+    <a href="javascript:void(0)" onclick="toggleMenu('internshipsMenu', event)">Internships</a>
+    <div class="dropdown" id="internshipsMenu">
+      <a href="#">Web Development Intern</a>
+      <a href="#">AI / ML Intern</a>
+      <a href="#">Python Intern</a>
+      <a href="#">Cyber Security Intern</a>
+    </div>
+  </div>
+
+  <div class="nav-item">
+    <a href="javascript:void(0)" onclick="toggleMenu('coursesMenu', event)">Courses</a>
+    <div class="dropdown" id="coursesMenu">
+      <a href="#">Full Stack Development</a>
+      <a href="#">Artificial Intelligence</a>
+      <a href="#">Machine Learning</a>
+      <a href="#">Cloud Computing</a>
+    </div>
+  </div>
+
+  <button class="btn-outline">Login</button>
+  <button class="btn-primary">Register</button>
+</nav>
+
+</header>
+
+<!-- HERO -->
+<section class="hero">
+
+  <!-- SEARCH BAR -->
+  <div class="hero-search">
+    <input type="text" placeholder="Search internships, jobs, courses..." />
+  </div>
+
+  <div class="hero-content">
+    <div class="hero-text">
+      <h1>India's <span>#1 platform</span></h1>
+      <p>For fresher jobs, internships and courses</p>
+
+      <div class="hero-buttons">
+        <button class="btn-google">
+          <img src="images/google-icon.png" alt="Google">
+          Continue with Google
+        </button>
+
+        <button class="btn-secondary">
+          Continue with Email 
+        </button>
+      </div>
+    </div>
+
+    <div class="hero-image">
+      <img src="images/hero.png" alt="Students learning together" />
+    </div>
+  </div>
+
+</section>
+
+<!-- TRENDING -->
+<section class="section">
+  <h2>Trending now</h2>
+
+  <div class="cards">
+    <div class="card hover-card">
+      <img src="images/card1.png" />
+      <h3>Placement Courses with AI</h3>
+      <button class="btn-link">Know more →</button>
+    </div>
+
+    <div class="card hover-card">
+      <img src="images/card2.png" />
+      <h3>Limited Time Offer</h3>
+      <button class="btn-link">Know more →</button>
+    </div>
+
+    <div class="card hover-card">
+      <img src="images/card3.png" />
+      <h3>Study Abroad</h3>
+      <button class="btn-link">Register Free →</button>
+    </div>
+  </div>
+</section>
+
+<!-- JOBS -->
+<section class="section soft-bg">
+  <h2>Fresher Jobs</h2>
+
+  <div class="job-grid">
+    <div class="job-card hover-card">
+      <h4>HR Associate</h4>
+      <p>Delhi • ₹11 LPA</p>
+      <a href="#">View details →</a>
+    </div>
+
+    <div class="job-card hover-card">
+      <h4>Admission Counselor</h4>
+      <p>Bangalore • ₹7 LPA</p>
+      <a href="#">View details →</a>
+    </div>
+
+    <div class="job-card hover-card">
+      <h4>Business Executive</h4>
+      <p>Mumbai • ₹6 LPA</p>
+      <a href="#">View details →</a>
+    </div>
+  </div>
+</section>
+
+<!-- POPULAR COURSES -->
+<section class="section light-bg">
+  <h2>Popular certification courses</h2>
+  <p class="subtitle">Fastest way to build your CV</p>
+
+  <div class="course-grid">
+    <div class="course-card hover-card">
+      <img src="images/course1.png">
+      <h4>Artificial Intelligence & ML</h4>
+      <span>8 weeks • ⭐ 4.5</span>
+      <a href="#">Know more →</a>
+    </div>
+
+    <div class="course-card hover-card">
+      <img src="images/course2.png">
+      <h4>Web Development with AI</h4>
+      <span>8 weeks • ⭐ 4.1</span>
+      <a href="#">Know more →</a>
+    </div>
+
+    <div class="course-card hover-card">
+      <img src="images/course3.png">
+      <h4>Programming with Python</h4>
+      <span>6 weeks • ⭐ 4.0</span>
+      <a href="#">Know more →</a>
+    </div>
+
+    <div class="course-card hover-card">
+      <img src="images/course4.png">
+      <h4>Digital Marketing with AI</h4>
+      <span>8 weeks • ⭐ 5.0</span>
+      <a href="#">Know more →</a>
+    </div>
+  </div>
+</section>
+
+<!-- RESUME -->
+<section class="resume">
+  <div class="resume-text">
+    <h2>No resume? No problem.</h2>
+    <p>AI powered resume builder for freshers</p>
+    <button class="btn-primary">Build my resume</button>
+  </div>
+
+  <div class="resume-image">
+    <img src="images/resume1.png" alt="Resume preview">
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <p>© 2026 Internship Portal | Responsive Design Task</p>
+</footer>
+<script>
+function toggleMenu(menuId, event) {
+  event.preventDefault();
+  event.stopPropagation();
+
+  document.querySelectorAll('.dropdown').forEach(menu => {
+    if (menu.id !== menuId) {
+      menu.style.display = 'none';
+    }
+  });
+
+  const menu = document.getElementById(menuId);
+  menu.style.display = menu.style.display === 'block' ? 'none' : 'block';
+}
+
+document.addEventListener('click', () => {
+  document.querySelectorAll('.dropdown').forEach(menu => {
+    menu.style.display = 'none';
+  });
+});
+</script>
+
+</body>
+</html>
